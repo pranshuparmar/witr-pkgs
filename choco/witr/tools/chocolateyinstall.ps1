@@ -1,11 +1,11 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64      = 'https://github.com/pranshuparmar/witr/releases/download/v0.3.4/witr-windows-amd64.zip'
-$checksum64 = '34ef930e6f53c026e952f5952442281640bae551e59477137a045f9a2141188f'
+$url64      = 'https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-windows-amd64.zip'
+$checksum64 = 'f3d3aab9433449c423dac82b9c92a16f3c5be8994a9a1f52a13800dea4ec21c7'
 $checksumType64 = 'sha256'
 
-$urlArm64      = 'https://github.com/pranshuparmar/witr/releases/download/v0.3.4/witr-windows-arm64.zip'
-$checksumArm64 = 'c1db651220bc8a86433fba7e680c87f9db868a41c0fb144427f37750ec62a7ce'
+$urlArm64      = 'https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-windows-arm64.zip'
+$checksumArm64 = '5f125e2bdd488e2b068d4f6e58f8dcfd78eb16772a08078869a169e13b92f5a9'
 $checksumTypeArm64 = 'sha256'
 
 $url = $url64
